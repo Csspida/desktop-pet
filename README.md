@@ -1,4 +1,5 @@
 # Desktop Pet
+![Screenshot](SCREENSHOT.png)
 
 A small desktop pet that follows your mouse cursor around the screen. Built with Python and tkinter.
 
