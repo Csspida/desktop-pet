@@ -22,4 +22,4 @@ Tested on Windows. I have not tested macOS or Linux. On Linux the pet appears in
 Near the top of `desktop_pet.py` you can change `FOLLOW_GAP`, `EASE` and `SLEEP_AFTER` to change how the pet behaves.
 
 ## About this project
-This is my first project. I built it with help from an AI assistant (Claude) while learning Python and Git.
+This is my first project. 
